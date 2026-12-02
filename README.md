@@ -39,3 +39,7 @@ Manual deploy: `npm run build && npx wrangler pages deploy dist --project-name c
 - [SAM 2.1 hiera-tiny](https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX) — Meta, Apache-2.0 (object segmentation)
 - [MI-GAN](https://github.com/Picsart-AI-Research/MI-GAN) — Picsart AI Research, MIT (inpainting)
 - [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) — Microsoft, MIT
+
+## License
+
+MIT (app code). The AI models keep their own licenses listed above.
