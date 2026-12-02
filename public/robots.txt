@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /models/
+
+Sitemap: https://clearcut-local.pages.dev/sitemap.xml

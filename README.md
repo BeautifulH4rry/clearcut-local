@@ -1,5 +1,9 @@
 # ClearCut Local
 
+**Try it: https://clearcut-local.pages.dev/** — free, no sign-up.
+
+![ClearCut Local](public/og.png)
+
 Loop around an object with your mouse — local AI does the rest.
 
 - **Keep** — keeps only the object you circled, everything else becomes transparent.
