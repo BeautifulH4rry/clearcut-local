@@ -1,0 +1,35 @@
+{
+  "samEncoder": {
+    "parts": [
+      "sam2/vision_encoder_int8.onnx"
+    ],
+    "size": 440423
+  },
+  "samEncoderData": {
+    "parts": [
+      "sam2/vision_encoder_int8.onnx_data.part0",
+      "sam2/vision_encoder_int8.onnx_data.part1",
+      "sam2/vision_encoder_int8.onnx_data.part2"
+    ],
+    "size": 52573088
+  },
+  "samDecoder": {
+    "parts": [
+      "sam2/prompt_encoder_mask_decoder_int8.onnx"
+    ],
+    "size": 289885
+  },
+  "samDecoderData": {
+    "parts": [
+      "sam2/prompt_encoder_mask_decoder_int8.onnx_data"
+    ],
+    "size": 8662016
+  },
+  "inpaint": {
+    "parts": [
+      "migan/migan_pipeline_v2.onnx.part0",
+      "migan/migan_pipeline_v2.onnx.part1"
+    ],
+    "size": 28079181
+  }
+}

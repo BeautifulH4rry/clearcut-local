@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.onnx binary
+*.onnx_data binary
+*.part[0-9] binary
+public/models/** binary
+public/models/manifest.json text eol=lf
